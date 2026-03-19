@@ -3,6 +3,11 @@
 	"version": "0.1.0",
 	"private": true,
 	"type": "module",
+	"author": "last-wave",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/last-wave/GP2040-CE"
+	},
 	"dependencies": {
 		"@hello-pangea/color-picker": "^3.2.2",
 		"bootstrap": "^5.3.0-alpha3",
@@ -24,7 +29,7 @@
 	},
 	"scripts": {
 		"analyze": "npx vite-bundle-visualizer",
-		"build": "npm run build-proto && npx vite build && npm run makefsdata",
+		"build": "npm run build-proto && vite build && npm run makefsdata",
 		"dev-server": "nodemon -r dotenv/config ./server/app.js",
 		"dev": "concurrently --kill-others \"npm run dev-server\" \"npm start\"",
 		"dev-board": "cross-env VITE_DEV_BASE_URL=http://192.168.7.1 npm start ",
